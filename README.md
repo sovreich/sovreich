@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="https://files.catbox.moe/i9icit.png"   
-    
+  <img src="https://files.catbox.moe/9fx7yg.png"   
   <details>
   <summary> art by friend</summary>
 
